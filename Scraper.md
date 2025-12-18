@@ -10,6 +10,24 @@ Key points:
 
 ---
 
+## Quick Links
+- [Core runtime modules](#core-runtime-modules)
+  - [`main.py` (single-run orchestrator)](#mainpy-single-run-orchestrator)
+  - [`scheduler.py` (repeated execution)](#schedulerpy-repeated-execution)
+- [Configuration (`config.py`)](#configuration-configpy)
+- [Website configs (`scrapers/website_config.py`)](#website-configs-scraperswebsite_configpy)
+- [Universal web scraping engine (`scrapers/web_scraper.py`)](#universal-web-scraping-engine-scrapersweb_scraperpy)
+- [Data model contract (`models/event_models.py`)](#data-model-contract-modelsevent_modelspy)
+- [Firestore integration (`firestore/database.py`)](#firestore-integration-firestoredatabasepy)
+- [Debug tooling (`inspect_event.py`)](#debug-tooling-inspect_eventpy)
+- [How to run locally](#how-to-run-locally)
+- [How to add a new website](#how-to-add-a-new-website)
+- [Known limitations / behavior to be aware of](#known-limitations--behavior-to-be-aware-of)
+- [Appendix: Files (quick reference)](#appendix-files-quick-reference)
+
+---
+
+
 ### Core runtime modules
 
 #### `main.py` (single-run orchestrator)
