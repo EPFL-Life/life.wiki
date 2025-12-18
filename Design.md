@@ -36,7 +36,7 @@ These wireframes establish:
 The next set of images visualises the **user flows** between key pages in the app.  
 Each diagram highlights how users move through the interface to complete a specific task.
 
-<p align="center">### 
+<p align="center">
 <img width="949" height="723" alt="user-flow1" src="https://github.com/user-attachments/assets/e16bcbba-4ea7-4b7d-a6d6-0b9b07782da9" />
 <img width="947" height="717" alt="user-flow2" src="https://github.com/user-attachments/assets/2e88a20d-be25-4c1d-8457-a6a2b86126fa" />
 <img width="1012" height="478" alt="user-flow3" src="https://github.com/user-attachments/assets/1deb149c-1840-427d-a26a-4eb8d0ace114" />
