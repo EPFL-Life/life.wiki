@@ -7,6 +7,7 @@ It serves as visual documentation for the app’s design phase and a reference f
 
 ## Quick Links
 - [Wireframes & User Flows](#wireframes-section)  
+- [Architecture Diagram](#architecture-diagram)  
 - [Mockup Designs](#mockups-section)  
 
 ---
@@ -46,6 +47,23 @@ Each diagram highlights how users move through the interface to complete a speci
 <img width="880" height="657" alt="user-flow7" src="https://github.com/user-attachments/assets/ed31460e-fd70-4970-96c8-845d59426de9" />
 <img width="976" height="574" alt="user-flow8" src="https://github.com/user-attachments/assets/8fdd64d4-e477-42a2-ad85-cfe7a9f86690" />
 </p>
+
+---
+
+## <a name="architecture-diagram"></a>Architecture Diagram
+This diagram provides a **high-level overview of the EPFL LIFE app architecture**, illustrating how the main components of the system interact with each other.
+
+The application follows the **Model–View–ViewModel (MVVM)** architectural pattern. The diagram highlights the separation of concerns between the **UI layer (Views)**, the **presentation logic (ViewModels)**, and the **data layer (Models and repositories)**, helping ensure a modular, maintainable, and testable codebase.
+
+It also shows how the app integrates external services such as **authentication** and **location services** as well as how data flows from user interactions through the ViewModels to the underlying data layer.
+
+This architectural view complements the wireframes and mockups by linking the **visual design** to the **technical structure** of the app. While this diagram focuses on the overall structure and responsibilities of each layer, detailed implementation and class-level design are documented separately in the project Wiki.
+
+
+<img width="2791" height="755" alt="architectureDiagram" src="https://github.com/user-attachments/assets/13b75d91-4555-4a71-8080-cdcf5387c3ff" />
+
+
+
 
 ---
 
