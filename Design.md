@@ -60,7 +60,7 @@ It also shows how the app integrates external services such as **authentication*
 This architectural view complements the wireframes and mockups by linking the **visual design** to the **technical structure** of the app. While this diagram focuses on the overall structure and responsibilities of each layer, detailed implementation and class-level design are documented separately in the project Wiki.
 
 
-<img width="2791" height="755" alt="architectureDiagram" src="https://github.com/user-attachments/assets/13b75d91-4555-4a71-8080-cdcf5387c3ff" />
+<img width="1400" height="375" alt="architectureDiagram" src="https://github.com/user-attachments/assets/13b75d91-4555-4a71-8080-cdcf5387c3ff" />
 
 
 
